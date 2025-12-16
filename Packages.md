@@ -356,6 +356,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | Package | Description |
 | ------- | ----------- |
 | [**libraries.python3.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/libraries.python3.vm) | Python 3 libraries useful for common reverse engineering tasks. |
+| [poetry.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/poetry.vm) | Python packaging and dependency management made easy |
 | [**pycdas.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/pycdas.vm) | pycdas is a Python byte-code disassembler. [Link](https://github.com/zrax/pycdc) |
 | [**pycdc.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/pycdc.vm) | pycdc is a Python decompiler. [Link](https://github.com/zrax/pycdc) |
 | [python3.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/python3.vm) | Python 3. |
