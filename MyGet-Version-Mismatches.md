@@ -5,7 +5,6 @@ The following packages local version do not match the latest version in MyGet.
 | 010editor.vm                             |                    16.0.2 |                    16.0.3 |
 | bytecodeviewer.vm                        |                    2.13.1 |                    2.13.2 |
 | capa.vm                                  |                     9.3.0 |                     9.3.1 |
-| cyberchef.vm                             |          10.19.4.20250219 |                   10.20.0 |
 | dokan.vm                                 |            2.3.0.20250505 |                     2.3.1 |
 | ghidra.vm                                |           12.0.0.20251216 |                    12.0.1 |
 | gowitness.vm                             |            3.0.5.20250506 |                     3.1.1 |
