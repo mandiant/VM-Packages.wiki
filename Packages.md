@@ -360,6 +360,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | [poetry.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/poetry.vm) | Python packaging and dependency management made easy |
 | [**pycdas.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/pycdas.vm) | pycdas is a Python byte-code disassembler. [Link](https://github.com/zrax/pycdc) |
 | [**pycdc.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/pycdc.vm) | pycdc is a Python decompiler. [Link](https://github.com/zrax/pycdc) |
+| [pylingual.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/pylingual.vm) | Python decompiler for modern Python versions. |
 | [python3.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/python3.vm) | Python 3. |
 | [**uncompyle6.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/uncompyle6.vm) | uncompyle6 is a decompiler for Python 1.0-3.8. [Link](https://github.com/rocky/python-uncompyle6) |
 | [unpy2exe.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/unpy2exe.vm) | unpy2exe extracts .pyc files from executables created with py2exe. [Link](https://github.com/matiasb/unpy2exe) |
