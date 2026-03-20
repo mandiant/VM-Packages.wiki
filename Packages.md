@@ -126,6 +126,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | [hasher.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/hasher.vm) | Hasher is a tool to calculate hashes. [Link](https://ericzimmerman.github.io) |
 | [**hashmyfiles.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/hashmyfiles.vm) | HashMyFiles calculates and exports various file hashes (MD5, SHA256, etc.) to clipboard and multiple file formats. [Link](https://www.nirsoft.net/utils/hash_my_files.html) |
 | [**magika.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/magika.vm) | Magika is an AI powered file type detection tool that uses deep learning to provide accurate detection. [Link](https://google.github.io/magika/) |
+| [stringsifter.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/stringsifter.vm) | StringSifter is a machine learning tool that automatically ranks strings based on their relevance for malware analysis. [Link](https://github.com/mandiant/stringsifter) |
 
 
 ## Forensic
@@ -361,6 +362,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | [**pycdc.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/pycdc.vm) | pycdc is a Python decompiler. [Link](https://github.com/zrax/pycdc) |
 | [python3.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/python3.vm) | Python 3. |
 | [**uncompyle6.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/uncompyle6.vm) | uncompyle6 is a decompiler for Python 1.0-3.8. [Link](https://github.com/rocky/python-uncompyle6) |
+| [unpy2exe.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/unpy2exe.vm) | unpy2exe extracts .pyc files from executables created with py2exe. [Link](https://github.com/matiasb/unpy2exe) |
 | [**unpyc3.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/unpyc3.vm) | unpyc3 is a decompiler for Python 3.7+. [Link](https://github.com/greyblue9/unpyc37-3.10) |
 
 
