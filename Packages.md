@@ -193,12 +193,12 @@ Note that packages installed as dependencies may not be marked in bold and still
 | ------- | ----------- |
 | [**ida.plugin.capa.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.capa.vm) | capa explorer is an IDAPython plugin that integrates capa with IDA Pro. [Link](https://github.com/mandiant/capa) |
 | [**ida.plugin.comida.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.comida.vm) | ComIDA is an IDAPython Plugin that help analyzing modules using COM. [Link](https://github.com/airbus-cert/comida) |
-| [ida.plugin.delphihelper.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.delphihelper.vm) | DelphiHelper [Link](https://github.com/eset/DelphiHelper) |
+| [**ida.plugin.delphihelper.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.delphihelper.vm) | DelphiHelper [Link](https://github.com/eset/DelphiHelper) |
 | [**ida.plugin.dereferencing.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.dereferencing.vm) | deREferencing is an IDAPython plugin that enhances registers and stack views by adding dereferenced pointers, colors, and other useful information. [Link](https://github.com/danigargu/deREferencing) |
 | [**ida.plugin.diaphora.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.diaphora.vm) | Diaphora is an IDAPython plugin that performs advanced program diffing by comparing assembler, pseudo-code, functions, and data structures. [Link](https://github.com/joxeankoret/diaphora) |
-| [ida.plugin.flare-emu.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.flare-emu.vm) | A user friendly scriptable emulation framework that supports multiple binary analysis tools. [Link](https://github.com/mandiant/flare-emu) |
+| [**ida.plugin.flare-emu.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.flare-emu.vm) | A user friendly scriptable emulation framework that supports multiple binary analysis tools. [Link](https://github.com/mandiant/flare-emu) |
 | [**ida.plugin.flare.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.flare.vm) | FLARE IDAPython plugins include Shellcode Hashes to find API calls from hashes and ApplyCalleeType to apply function prototypes to indirect calls. [Link](https://github.com/mandiant/flare-ida) |
-| [ida.plugin.hashdb.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.hashdb.vm) | HashDB is an IDAPython plugin that connects to an online community library to look up hashes, identifying API names and strings in malware. [Link](https://github.com/OALabs/hashdb) |
+| [**ida.plugin.hashdb.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.hashdb.vm) | HashDB is an IDAPython plugin that connects to an online community library to look up hashes, identifying API names and strings in malware. [Link](https://github.com/OALabs/hashdb) |
 | [**ida.plugin.hrtng.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.hrtng.vm) | hrtng is an IDA Pro plugin with features such as decryption, automation, deobfuscation, patching, lib code recognition and pseudocode transformations. [Link](https://github.com/KasperskyLab/hrtng) |
 | [**ida.plugin.ifl.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.ifl.vm) | IFL (Interactive Functions List) is an IDAPython plugin for navigating function references and importing reports from tools like PE-sieve. [Link](https://github.com/hasherezade/ida_ifl) |
 | [ida.plugin.lighthouse.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.lighthouse.vm) | Lighthouse is an IDAPython plugin that explores code coverage, providing interactive controls to study execution maps. [Link](https://github.com/gaasedelen/lighthouse) |
@@ -261,7 +261,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | Package | Description |
 | ------- | ----------- |
 | [**fakenet-ng.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/fakenet-ng.vm) | FakeNet-NG is a dynamic network analysis tool. |
-| [fiddler.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/fiddler.vm) | Intercepts, decrypts, and analyzes HTTPS traffic |
+| [**fiddler.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/fiddler.vm) | Intercepts, decrypts, and analyzes HTTPS traffic |
 | [**internet_detector.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/internet_detector.vm) | Tool that changes the background and a taskbar icon if it detects internet connectivity |
 | [networkminer.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/networkminer.vm) | NetworkMiner is a network forensics tool for extracting artifacts (files, images, emails, passwords) from PCAP files and live traffic.  [Link](https://www.netresec.com/?page=NetworkMiner) |
 | [**nmap.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/nmap.vm) | Port scanning utility and nc replacement with extended features |
@@ -361,7 +361,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | [poetry.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/poetry.vm) | Python packaging and dependency management made easy |
 | [**pycdas.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/pycdas.vm) | pycdas is a Python byte-code disassembler. [Link](https://github.com/zrax/pycdc) |
 | [**pycdc.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/pycdc.vm) | pycdc is a Python decompiler. [Link](https://github.com/zrax/pycdc) |
-| [pylingual.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/pylingual.vm) | Python decompiler for modern Python versions. |
+| [**pylingual.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/pylingual.vm) | Python decompiler for modern Python versions. |
 | [python3.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/python3.vm) | Python 3. |
 | [**uncompyle6.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/uncompyle6.vm) | uncompyle6 is a decompiler for Python 1.0-3.8. [Link](https://github.com/rocky/python-uncompyle6) |
 | [unpy2exe.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/unpy2exe.vm) | unpy2exe extracts .pyc files from executables created with py2exe. [Link](https://github.com/matiasb/unpy2exe) |
