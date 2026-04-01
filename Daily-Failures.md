@@ -2,8 +2,6 @@ This file displays the packages that failed to install in the [daily action](htt
 | Run   | Date  | Count | Packages |
 | :---- | :---- | :---- | :------- |
 | [#1603](https://github.com/mandiant/VM-Packages/actions/runs/23834589988) Win22 | 2026-04-01 07:31 | 1/292 | [metasploit.vm](https://github.com/mandiant/VM-Packages/blob/256238e6dee69946f902820458866098b45a357f/packages/metasploit.vm) |
-| [#1602](https://github.com/mandiant/VM-Packages/actions/runs/23831894516) Win22 (Combined) | 2026-04-01 05:48 | 0/73 | :partying_face:  |
-| [#1600](https://github.com/mandiant/VM-Packages/actions/runs/23830842899) Win22 (Combined) | 2026-04-01 04:26 | 0/73 | :partying_face:  |
 | [#1597](https://github.com/mandiant/VM-Packages/actions/runs/23701126104) Win22 | 2026-03-29 09:41 | 2/294 | [apimonitor.vm](https://github.com/mandiant/VM-Packages/blob/57ae66eb0fdbf96ea38874aafb311f58c8960407/packages/apimonitor.vm) [metasploit.vm](https://github.com/mandiant/VM-Packages/blob/57ae66eb0fdbf96ea38874aafb311f58c8960407/packages/metasploit.vm) |
 | [#1596](https://github.com/mandiant/VM-Packages/actions/runs/23677061406) Win22 | 2026-03-28 09:41 | 1/294 | [metasploit.vm](https://github.com/mandiant/VM-Packages/blob/57ae66eb0fdbf96ea38874aafb311f58c8960407/packages/metasploit.vm) |
 | [#1595](https://github.com/mandiant/VM-Packages/actions/runs/23673367708) Win22 | 2026-03-28 06:06 | 1/294 | [metasploit.vm](https://github.com/mandiant/VM-Packages/blob/57ae66eb0fdbf96ea38874aafb311f58c8960407/packages/metasploit.vm) |
