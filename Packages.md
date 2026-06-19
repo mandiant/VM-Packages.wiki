@@ -77,6 +77,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | [**binaryninja.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/binaryninja.vm) | Binary Ninja is an interactive decompiler, disassembler, debugger, and binary analysis platform. [Link](https://binary.ninja) |
 | [**cutter.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/cutter.vm) | Cutter is a FOSS dissassembler/decompiler. [Link](https://github.com/rizinorg/cutter) |
 | [**ghidra.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ghidra.vm) | Ghidra is a software reverse engineering (SRE) suite of tools developed by NSA's Research Directorate in support of the Cybersecurity mission. [Link](https://www.nsa.gov/ghidra) |
+| [hcli.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/hcli.vm) | Hex-Rays Command Line Interface (HCLI) [Link](https://github.com/HexRaysSA/ida-hcli) |
 | [**idafree.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/idafree.vm) | IDA Free is the free version of IDA Pro, a powerful Interactive DisAssembler and debugger. [Link](https://hex-rays.com/ida-free) |
 | [idapro.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/idapro.vm) | IDA Pro 9 is an interactive DisAssembler and debugger. Requires `ida-pro_9*.exe` (optional `.hexlic`) from https://hex-rays.com/ida-pro in the Desktop. [Link](https://hex-rays.com/ida-pro) |
 
@@ -193,6 +194,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | ------- | ----------- |
 | [**ida.plugin.capa.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.capa.vm) | capa explorer is an IDAPython plugin that integrates capa with IDA Pro. [Link](https://github.com/mandiant/capa) |
 | [**ida.plugin.comida.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.comida.vm) | ComIDA is an IDAPython Plugin that help analyzing modules using COM. [Link](https://github.com/airbus-cert/comida) |
+| [ida.plugin.cyberchef.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.cyberchef.vm) | IDA CyberChef is an IDA Pro plugin that integrates CyberChef operations directly into the disassembler. [Link](https://github.com/HexRaysSA/ida-cyberchef) |
 | [**ida.plugin.delphihelper.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.delphihelper.vm) | DelphiHelper [Link](https://github.com/eset/DelphiHelper) |
 | [**ida.plugin.dereferencing.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.dereferencing.vm) | deREferencing is an IDAPython plugin that enhances registers and stack views by adding dereferenced pointers, colors, and other useful information. [Link](https://github.com/danigargu/deREferencing) |
 | [**ida.plugin.diaphora.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ida.plugin.diaphora.vm) | Diaphora is an IDAPython plugin that performs advanced program diffing by comparing assembler, pseudo-code, functions, and data structures. [Link](https://github.com/joxeankoret/diaphora) |
@@ -283,6 +285,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | [**dll-to-exe.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/dll-to-exe.vm) | Converts a DLL into a ready-to-use EXE |
 | [**explorersuite.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/explorersuite.vm) | A suite of tools including CFF Explorer and a process viewer. |
 | [pdbs.pdbresym.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/pdbs.pdbresym.vm) | PDBs downloaded using PDBReSym. Requires substantial disk space. |
+| [pe_detective.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/pe_detective.vm) | PE Detective detects compilers, packers, cryptors and installers used on PE files. [Link](https://ntcore.com/pe-detective/) |
 | [**pe_unmapper.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/pe_unmapper.vm) | Small tool to convert beteween the PE alignments (raw and virtual) |
 | [peanatomist.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/peanatomist.vm) | PE Analysis tool providing detailed information |
 | [**pebear.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/pebear.vm) | Delivers fast and flexible "first view" for malware analysts |
@@ -298,8 +301,10 @@ Note that packages installed as dependencies may not be marked in bold and still
 | [**advanced-installer.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/advanced-installer.vm) | Advanced Installer is a Windows installer authoring tool that can be used to analyze MSI files. |
 | [**asar.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/asar.vm) | asar decompresses .asar archives |
 | [**autoit-ripper.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/autoit-ripper.vm) | Extracts compiled AutoIt scripts from PE executables. |
+| [mal_unpack.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/mal_unpack.vm) | Dynamic malware unpacker based on PE-sieve [Link](https://github.com/hasherezade/mal_unpack) |
 | [**pkg-unpacker.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/pkg-unpacker.vm) | Unpacker for pkg applications. |
 | [**uniextract2.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/uniextract2.vm) | Universal Extractor 2 is an unofficial updated and extended version of the original UniExtract by Jared Breland. |
+| [unipacker.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/unipacker.vm) | unipacker is an automatic unpacker for Windows executables using Unicorn emulation engine. [Link](https://github.com/unipacker/unipacker) |
 | [**upx.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/upx.vm) | UPX is a free, secure, portable, extendable, high-performance executable packer for several executable formats. |
 
 
@@ -484,6 +489,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | [**extreme_dumper.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/extreme_dumper.vm) | ExtremeDumper is a .NET Assembly Dumper from memory of processes. [Link](https://gitee.com/keyestore/ExtremeDumper) |
 | [**garbageman.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/garbageman.vm) | GarbageMan is a set of tools designed for .NET heap analysis. [Link](https://github.com/WithSecureLabs/GarbageMan) |
 | [**ilspy.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/ilspy.vm) | ILSpy is a .NET assembly browser and decompiler. [Link](https://github.com/icsharpcode/ILSpy) |
+| [ilspycmd.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/ilspycmd.vm) | Command-line tool for ILSpy decompiler. [Link](https://github.com/icsharpcode/ILSpy) |
 | [**net-reactor-slayer.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/net-reactor-slayer.vm) | NETReactorSlayer is a deobfuscator and unpacker for Eziriz .NET Reactor. [Link](https://github.com/SychicBoy/NETReactorSlayer) |
 | [**psnotify.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/psnotify.vm) | psnotify is a POC tool to fight .NET anti-dumping tricks. [Link](https://github.com/WithSecureLabs/GarbageMan/tree/master/psnotify) |
 | [**rundotnetdll.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/rundotnetdll.vm) | RunDotNetDll is a utility to list all methods of a given .NET Assembly and to invoke them. [Link](https://github.com/enkomio/RunDotNetDll) |
