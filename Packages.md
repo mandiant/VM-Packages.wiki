@@ -371,7 +371,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | [**uncompyle6.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/uncompyle6.vm) | uncompyle6 is a decompiler for Python 1.0-3.8. [Link](https://github.com/rocky/python-uncompyle6) |
 | [unpy2exe.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/unpy2exe.vm) | unpy2exe extracts .pyc files from executables created with py2exe. [Link](https://github.com/matiasb/unpy2exe) |
 | [**unpyc3.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/unpyc3.vm) | unpyc3 is a decompiler for Python 3.7+. [Link](https://github.com/greyblue9/unpyc37-3.10) |
-| [uv.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/uv.vm) | uv is an extremely fast Python package and project manager written in Rust. |
+| [uv.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/uv.vm) | An extremely fast Python package and project manager written in Rust. |
 
 
 ## Reconnaissance
