@@ -14,8 +14,6 @@ The following packages local version do not match the latest version in MyGet.
 | ilspy.vm                                 |                    10.1.0 |                    10.1.1 |
 | nasm.vm                                  |                     3.1.0 |                     3.2.0 |
 | notepadplusplus.vm                       |                     8.9.6 |                     8.9.7 |
-| npcap.vm                                 |                    1.88.0 |             1.88.20260722 |
-| regcool.vm                               |            0.0.0.20260219 |            0.0.0.20260722 |
 | tor-browser.vm                           |                   15.0.15 |                   15.0.19 |
 | ttd.vm                                   |         1.11.584.20260316 |                  1.11.611 |
 | vb-decompiler-lite.vm                    |            0.0.0.20260616 |            0.0.0.20260722 |
