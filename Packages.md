@@ -481,6 +481,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | ------- | ----------- |
 | [**codetrack.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/codetrack.vm) | CodeTrack is a free .NET Performance Profile and Execution Analyzer. [Link](https://www.getcodetrack.com) |
 | [**de4dot-cex.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/de4dot-cex.vm) | de4dot CEx is a de4dot fork with full support for vanilla ConfuserEx. [Link](https://github.com/ViRb3/de4dot-cex) |
+| [de4dotex.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/de4dotex.vm) | de4dotEx is a fork of de4dot that contains fixes and additions made in various different forks over the years. [Link](https://github.com/GDATAAdvancedAnalytics/de4dotEx) |
 | [**dnlib.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/dnlib.vm) | dnlib is a .NET module/assembly reader/writer library. [Link](https://github.com/0xd4d/dnlib) |
 | [**dnspyex.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/dnspyex.vm) | dnSpyEx is a unofficial continuation of the dnSpy project which is a debugger and .NET assembly editor. [Link](https://github.com/dnSpyEx/dnSpy) |
 | [**dotdumper.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/dotdumper.vm) | DotDumper is an automatic unpacker and logger for DotNet Framework targeting files. [Link](https://github.com/advanced-threat-research/DotDumper) |
