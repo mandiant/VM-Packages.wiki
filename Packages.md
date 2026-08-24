@@ -226,6 +226,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | [**apktool.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/apktool.vm) | A tool for reverse engineering 3rd party, closed, binary Android apps. |
 | [**bytecodeviewer.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/bytecodeviewer.vm) | A lightweight user-friendly Java/Android Bytecode Viewer, Decompiler and more. |
 | [**dex2jar.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/dex2jar.vm) | Tools to work with android .dex and java .class files. |
+| [jadx.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/jadx.vm) | Dex to Java decompiler. [Link](https://github.com/skylot/jadx) |
 | [openjdk.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/openjdk.vm) | Metapackage for OpenJDK to ensure all packages use the same OpenJDK version. |
 | [**recaf.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/recaf.vm) | java bytecode editor |
 
