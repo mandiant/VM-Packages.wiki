@@ -447,6 +447,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | [**systeminformer.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/systeminformer.vm) | A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware. |
 | [vnc-viewer.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/vnc-viewer.vm) | Tool for connecting to and interacting with VNC servers. |
 | [winscp.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/winscp.vm) | WinSCP is an open source free SFTP client, SCP client, FTPS client and FTP client for Windows. Its main function is file transfer between a local and a remote computer. |
+| [yara-x.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/yara-x.vm) | YARA-X is a re-incarnation of YARA that intends to be faster, safer and more user-friendly. [Link](https://github.com/VirusTotal/yara-x) |
 | [**yara.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/yara.vm) | YARA helps identify and classify malware by creating rules based on textual or binary patterns. |
 
 
