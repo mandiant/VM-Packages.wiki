@@ -487,6 +487,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | [**dnlib.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/dnlib.vm) | dnlib is a .NET module/assembly reader/writer library. [Link](https://github.com/0xd4d/dnlib) |
 | [**dnspyex.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/dnspyex.vm) | dnSpyEx is a unofficial continuation of the dnSpy project which is a debugger and .NET assembly editor. [Link](https://github.com/dnSpyEx/dnSpy) |
 | [**dotdumper.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/dotdumper.vm) | DotDumper is an automatic unpacker and logger for DotNet Framework targeting files. [Link](https://github.com/advanced-threat-research/DotDumper) |
+| [dotnet-10.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/dotnet-10.vm) | .NET 10. |
 | [dotnet-6.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/dotnet-6.vm) | .NET 6. |
 | [dotnet-8.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/dotnet-8.vm) | .NET 8. |
 | [dotnet-9.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/dotnet-9.vm) | .NET 9. |
