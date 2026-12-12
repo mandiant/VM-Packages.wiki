@@ -266,7 +266,7 @@ Note that packages installed as dependencies may not be marked in bold and still
 | [**fakenet-ng.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/fakenet-ng.vm) | FakeNet-NG is a dynamic network analysis tool. |
 | [**fiddler.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/fiddler.vm) | Intercepts, decrypts, and analyzes HTTPS traffic |
 | [**internet_detector.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/internet_detector.vm) | Tool that changes the background and a taskbar icon if it detects internet connectivity |
-| [networkminer.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/networkminer.vm) | NetworkMiner is a network forensics tool for extracting artifacts (files, images, emails, passwords) from PCAP files and live traffic.  [Link](https://www.netresec.com/?page=NetworkMiner) |
+| [networkminer.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/networkminer.vm) | NetworkMiner is a network forensics tool for extracting artifacts (files, images, emails, passwords) from PCAP files and live traffic. [Link](https://www.netresec.com/?page=NetworkMiner) |
 | [**nmap.vm**](https://github.com/mandiant/VM-Packages/tree/main/packages/nmap.vm) | Port scanning utility and nc replacement with extended features |
 | [npcap.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/npcap.vm) | Npcap is an architecture for packet capture and network analysis for Windows operating systems, consisting of a software library and a network driver. |
 | [openvpn.vm](https://github.com/mandiant/VM-Packages/tree/main/packages/openvpn.vm) | OpenVPN is a full-featured open source SSL VPN solution that accommodates a wide range of configurations. |
