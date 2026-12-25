@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "label": "failures Win11",
-  "message": "1/303",
-  "color": "orange"
+  "message": "2/303",
+  "color": "red"
 }
